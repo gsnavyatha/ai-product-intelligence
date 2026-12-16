@@ -1,0 +1,6 @@
+interaction_id,user_id,accepted,regenerated,tokens_used,cost_usd
+1,101,1,0,500,0.01
+2,102,0,1,800,0.016
+3,101,1,0,300,0.006
+4,103,1,0,600,0.012
+5,102,0,1,900,0.018

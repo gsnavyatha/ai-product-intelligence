@@ -1,0 +1,6 @@
+model_id,model_name,provider,total_requests,total_input_tokens,total_output_tokens,total_tokens,total_cost_usd,avg_cost_per_request,cost_per_million_tokens,cost_share_pct
+1,gpt-4o,OpenAI,19895,40372779,19550547,59923326,296.437423,0.014900,4.9469,39.04
+2,gemini-flash,Google,19943,40006548,19515916,59522464,11.807271,0.000592,0.1984,1.56
+3,gpt-4o-mini,OpenAI,19685,39612784,19302534,58915318,17.523357,0.000890,0.2974,2.31
+4,llama-3,Meta,20155,40828818,19849123,60677941,12.135571,0.000602,0.2000,1.60
+5,claude-sonnet,Anthropic,20322,40929729,19906926,60836655,421.393077,0.020736,6.9266,55.50

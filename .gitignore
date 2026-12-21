@@ -14,3 +14,7 @@ old_project.py/
 
 # Generated datasets
 data/raw/
+
+# Tableau recovery and backup files
+*.twbr
+tableau/overview_backup.csv

@@ -1,0 +1,5 @@
+month,active_users,new_observed_users,returning_users,retained_users,previous_month_users,retention_rate_pct
+2026-11-01,4996,0,4996,4988,4992,99.92
+2026-09-01,4824,4824,0,0,,
+2026-12-01,4798,0,4798,4794,4996,95.96
+2026-10-01,4992,176,4816,4816,4824,99.83

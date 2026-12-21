@@ -1,0 +1,4 @@
+subscription_tier,active_users,total_requests,total_sessions,total_tokens,total_cost_usd,requests_per_user
+Enterprise,252,5079,4531,15180786,38.21,20.15
+Free,3525,70677,63367,211715375,536.21,20.05
+Pro,1223,24244,21718,72979543,184.87,19.82

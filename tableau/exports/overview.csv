@@ -1,0 +1,2 @@
+total_requests,active_users,total_sessions,total_input_tokens,total_output_tokens,total_tokens,total_cost_usd,avg_latency_ms,success_rate_pct
+100000,5000,89616,201750658,98125046,299875704,759.30,1290.72,97.06

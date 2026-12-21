@@ -1,0 +1,5 @@
+month,total_requests,active_users,observed_days,total_tokens,total_cost_usd,avg_latency_ms,previous_month_requests,previous_month_users,previous_month_cost,request_growth_pct,user_growth_pct,cost_growth_pct,avg_daily_requests
+2026-09-01,16699,4824,15,49815709,129.66,1286.05,,,,,,,1113.27
+2026-10-01,34372,4992,31,103226718,261.41,1293.36,16699,4824,129.66,105.83,3.48,101.61,1108.77
+2026-11-01,33351,4996,30,100326341,251.91,1290.53,34372,4992,261.41,-2.97,0.08,-3.63,1111.70
+2026-12-01,15578,4798,14,46506936,116.32,1290.31,33351,4996,251.91,-53.29,-3.96,-53.82,1112.71
